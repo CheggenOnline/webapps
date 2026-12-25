@@ -2,5 +2,5 @@
   "id":"./","name":"Huset","short_name":"Huset","lang":"nb",
   "description":"Hjemmets felles kontrollpanel for Homey",
   "start_url":"./","scope":"./","display":"standalone","background_color":"#0b1220","theme_color":"#0b1220",
-  "icons":[{"src":"./huset-192.png","sizes":"192x192","type":"image/png"},{"src":"./huset-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+  "icons":[{"src":"../../huset/huset-192.png","sizes":"192x192","type":"image/png"},{"src":"../../huset/huset-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
 }
