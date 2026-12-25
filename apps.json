@@ -1,6 +1,6 @@
 {
   "registryVersion": 1,
-  "updated": "2026-08-23",
+  "updated": "2026-12-25",
   "apps": [
     {
       "slug": "travel",
@@ -144,6 +144,19 @@
       "lang": "no",
       "tags": ["spill"],
       "added": "2025-08-13"
+    },
+    {
+      "slug": "huset",
+      "name": "Huset",
+      "tagline": "Felles kontrollpanel for lys, brytere og Homey Flows",
+      "icon": "🏡",
+      "accent": "#7abaff",
+      "location": "local",
+      "url": "./huset/",
+      "repo": "CheggenOnline/webapps",
+      "lang": "no",
+      "tags": ["smarthjem", "familie"],
+      "added": "2026-12-25"
     }
   ]
 }
